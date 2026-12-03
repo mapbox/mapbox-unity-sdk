@@ -60,8 +60,6 @@ GameObject:
   m_Component:
   - component: {fileID: 7512784582823842731}
   - component: {fileID: 7512784582823842730}
-  - component: {fileID: 7512784582823842725}
-  - component: {fileID: 7512784582823842728}
   m_Layer: 0
   m_Name: LocationModule
   m_TagString: Untagged
@@ -96,48 +94,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b55f37f9a6f7e44f7bb35e6bc3863847, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _deviceLocationProviderUnity: {fileID: 7512784582823842725}
-  _deviceLocationProviderAndroid: {fileID: 0}
-  _editorLocationProvider: {fileID: 7512784582823842728}
-  _transformLocationProvider: {fileID: 0}
+  LocationProviderType: 1
+  _mapboxLocationProviderSettings:
+    AccuracyLevel: 0
+    Displacement: 0
+    MinimumInterval: 0
+    MaximumInterval: 0
+    Interval: 0
+  _unityLocationProviderSettings:
+    DesiredAccuracyInMeters: 5
+    UpdateDistanceInMeters: 5
+    UpdateTimeInMilliSeconds: 1000
+  EditorLatitudeLongitude: 60.1712373,24.9435977
   _dontDestroyOnLoad: 0
---- !u!114 &7512784582823842725
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7512784582823842726}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a38712e93231418a84665190b8473d0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _desiredAccuracyInMeters: 5
-  _updateDistanceInMeters: 5
-  _updateTimeInMilliSeconds: 1000
-  _userHeadingSmoothing: {fileID: 0}
-  _deviceOrientationSmoothing: {fileID: 0}
-  _editorDebuggingOnly:
-    _mockUnityInputLocation: 0
-    _locationLogFile: {fileID: 0}
---- !u!114 &7512784582823842728
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7512784582823842726}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 60712efc3153a4819b0c79437175846d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _accuracy: 0
-  _autoFireEvent: 1
-  _updateInterval: 0
-  _sendEvent: 0
-  _latitudeLongitude: 60.1712373,24.9435977
 --- !u!1 &7512784583129558683
 GameObject:
   m_ObjectHideFlags: 0
@@ -296,7 +265,6 @@ GameObject:
   - component: {fileID: 7512784584146348565}
   - component: {fileID: 7512784584146348574}
   - component: {fileID: 7512784584146348568}
-  - component: {fileID: 529335693}
   - component: {fileID: 8889981150362499610}
   m_Layer: 0
   m_Name: LocationBasedMap
@@ -391,22 +359,6 @@ MonoBehaviour:
     RejectTilesOutsideZoom: {x: 12, y: 16}
   _layerVisualizers:
   - {fileID: 11400000, guid: 4aa8336b8547a4f4fa3bff4d3fb0c106, type: 2}
---- !u!114 &529335693
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7512784584146348567}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 46cd4a863e31244f891143a5bab077bc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  InitializeMap: 1
-  ContinueAfterInitialization: 0
-  _locationProvider: {fileID: 7512784582823842730}
-  _map: {fileID: 7512784584146348565}
 --- !u!114 &8889981150362499610
 MonoBehaviour:
   m_ObjectHideFlags: 0
